@@ -94,4 +94,15 @@ h1{
 .Learn-more-btn:hover{
     background: none;
     color: #fff
+
+}
+@media screen and (max-width: 768px){
+    #anime-list{
+        flex-direction: column;
+        align-items: center;
+    }
+    .description{
+        text-align: center;
+    }
+    
 }
